@@ -1,0 +1,29 @@
+{
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "prettier": "^3.9.6",
+    "typescript": "^7.0.2"
+  },
+  "name": "p1_task_api",
+  "version": "1.0.0",
+  "description": "Recap project for Typescript using expressJS with vite.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sozai83/p1_task_api.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Sozai83/p1_task_api/issues"
+  },
+  "homepage": "https://github.com/Sozai83/p1_task_api#readme"
+}
